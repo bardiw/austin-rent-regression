@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.original.pdf
+ex_03.txt
+SMBA26-Exercises-3-Answer-sheet.docx
+SMBA26-Exercises-3.pdf
+/AptsForRentAustin.csv

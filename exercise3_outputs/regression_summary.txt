@@ -1,0 +1,73 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         price_per_area   R-squared:                       0.511
+Model:                            OLS   Adj. R-squared:                  0.472
+Method:                 Least Squares   F-statistic:                     13.11
+Date:                Sun, 22 Nov 2026   Prob (F-statistic):           8.07e-25
+Time:                        21:13:19   Log-Likelihood:                -107.73
+No. Observations:                 231   AIC:                             251.5
+Df Residuals:                     213   BIC:                             313.4
+Df Model:                          17                                         
+Covariance Type:            nonrobust                                         
+==================================================================================
+                     coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------
+const              3.0454      0.170     17.933      0.000       2.711       3.380
+bedrooms           0.2413      0.063      3.830      0.000       0.117       0.366
+bathrooms         -0.5527      0.123     -4.485      0.000      -0.796      -0.310
+has_fridge        -0.0325      0.133     -0.244      0.808      -0.296       0.231
+has_parking        0.1030      0.115      0.892      0.374      -0.125       0.331
+has_elev           0.1639      0.150      1.090      0.277      -0.133       0.460
+has_gym           -0.0096      0.087     -0.109      0.913      -0.182       0.163
+has_pool          -0.1049      0.081     -1.295      0.197      -0.265       0.055
+has_clubhouse      0.0822      0.097      0.849      0.397      -0.109       0.273
+has_dishwasher    -0.0277      0.121     -0.230      0.818      -0.266       0.210
+has_internet      -0.0269      0.149     -0.181      0.857      -0.320       0.267
+zipcode_78704     -0.4574      0.107     -4.262      0.000      -0.669      -0.246
+zipcode_78705     -0.8283      0.139     -5.942      0.000      -1.103      -0.554
+zipcode_78741     -0.8460      0.118     -7.147      0.000      -1.079      -0.613
+zipcode_78745     -1.0025      0.123     -8.150      0.000      -1.245      -0.760
+zipcode_78753     -1.2324      0.129     -9.538      0.000      -1.487      -0.978
+zipcode_78758     -0.8818      0.123     -7.144      0.000      -1.125      -0.638
+zipcode_78759     -1.0802      0.128     -8.470      0.000      -1.332      -0.829
+==============================================================================
+Omnibus:                       20.718   Durbin-Watson:                   2.314
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               31.206
+Skew:                           0.556   Prob(JB):                     1.67e-07
+Kurtosis:                       4.415   Cond. No.                         23.1
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Diagnostic tests:
+                     test  statistic      p_value                                 guideline
+                R-squared   0.511366          NaN                              At least 0.5
+       Adjusted R-squared   0.472368          NaN                               Descriptive
+                Overall F  13.112322 8.065682e-25           p < 0.05: some slope is nonzero
+             Shapiro-Wilk   0.972318 1.727686e-04         p >= 0.05: normality not rejected
+              Jarque-Bera  31.206329 1.673524e-07         p >= 0.05: normality not rejected
+            Durbin-Watson   2.313910          NaN              1.5 to 2.5, in CSV row order
+ Koenker Breusch-Pagan LM  34.713461 6.782831e-03 p >= 0.05: constant variance not rejected
+Breusch-Pagan auxiliary F   2.215838 4.756634e-03 p >= 0.05: constant variance not rejected
+         Condition number  23.142113          NaN                              At most 1000
+
+Variance inflation factors:
+          term      VIF
+      bedrooms 1.314760
+     bathrooms 1.230333
+    has_fridge 3.356231
+   has_parking 4.522492
+      has_elev 3.235847
+       has_gym 1.599372
+      has_pool 2.321668
+ has_clubhouse 1.431521
+has_dishwasher 4.599702
+  has_internet 3.484702
+ zipcode_78704 2.914481
+ zipcode_78705 1.793060
+ zipcode_78741 2.639117
+ zipcode_78745 2.235535
+ zipcode_78753 2.306691
+ zipcode_78758 2.322839
+ zipcode_78759 2.325728

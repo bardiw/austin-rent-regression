@@ -1,0 +1,10 @@
+test,statistic,p_value,guideline
+R-squared,0.5113664427480251,,At least 0.5
+Adjusted R-squared,0.47236752033824303,,Descriptive
+Overall F,13.112322370726835,8.065682204028118e-25,p < 0.05: some slope is nonzero
+Shapiro-Wilk,0.9723180283749937,0.00017276864830808458,p >= 0.05: normality not rejected
+Jarque-Bera,31.206328613876614,1.6735236004504218e-07,p >= 0.05: normality not rejected
+Durbin-Watson,2.313910052317354,,"1.5 to 2.5, in CSV row order"
+Koenker Breusch-Pagan LM,34.7134613200406,0.006782831105590419,p >= 0.05: constant variance not rejected
+Breusch-Pagan auxiliary F,2.2158384043143045,0.0047566339745964276,p >= 0.05: constant variance not rejected
+Condition number,23.142113361497145,,At most 1000
